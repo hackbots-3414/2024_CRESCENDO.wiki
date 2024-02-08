@@ -6,6 +6,7 @@ This is the simplest case and should be our first attempt
 
 
 # 3. With the note fairly close to the robot, the intake stats, aligns with the note and moves the robot to take it in
+  The Behavior we need to see is that when the IR sensor detects a note, the robot needs to stop. If the sensor sees a note and the IR sensor doesn't detect a note then we start. If we have started then we want to continue running until the IR sensor says it has DETECTED a note. 
 
 
 # 4. With the note a medium distance, the intake starts aligns with the note
